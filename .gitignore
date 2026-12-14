@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Secrets
+.env
+
+# Page HTML is never committed (see docs/adr/0002)
+data/raw/
+data/cache/
+
+# Private working notes
+docs/private/
